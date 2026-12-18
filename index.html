@@ -6,9 +6,217 @@
     <link href="styles/styles.css" rel="stylesheet"/>
     <link href="styles/forms.css" rel="stylesheet"/>
     <link href="scripts/script.js" rel="script"/>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: #263b35;
+            --muted: #66746d;
+            --paper: #f5f3ed;
+            --surface: #fffefa;
+            --green: #315b4c;
+            --wine: #8d4651;
+            --line: #deded3;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 48px 28px;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+            line-height: 1.65;
+        }
+
+        h1 {
+            margin: 0 0 36px;
+            padding: 38px 32px;
+            border-bottom: 4px solid var(--wine);
+            background: var(--green);
+            color: var(--surface);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            line-height: 1.15;
+            text-align: center;
+        }
+
+        section {
+            margin: 0 0 22px;
+            padding: 28px 32px;
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--surface);
+            box-shadow: 0 5px 18px rgb(38 59 53 / 5%);
+        }
+
+        h2,
+        h3 {
+            color: var(--green);
+            font-family: Georgia, "Times New Roman", serif;
+            line-height: 1.3;
+        }
+
+        h2 {
+            margin: 0 0 14px;
+            font-size: 1.7rem;
+        }
+
+        h3 {
+            margin: 24px 0 10px;
+            font-size: 1.2rem;
+        }
+
+        p {
+            max-width: 68ch;
+            margin: 0 0 12px;
+            color: var(--muted);
+        }
+
+        figure {
+            margin: 18px 0 0;
+        }
+
+        figure img {
+            display: block;
+            width: min(100%, 560px);
+            height: auto;
+            margin: 0 auto;
+            border-radius: 4px;
+        }
+
+        li {
+            padding: 3px 0;
+        }
+
+        li::marker {
+            color: var(--wine);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            text-align: left;
+        }
+
+        th,
+        td {
+            padding: 11px 14px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        th {
+            background: #e9eee8;
+            color: var(--green);
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px 18px;
+            max-width: 680px;
+        }
+
+        label {
+            align-self: end;
+            color: var(--ink);
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        input,
+        select {
+            width: 100%;
+            min-height: 44px;
+            padding: 9px 11px;
+            border: 1px solid #b9c3ba;
+            border-radius: 4px;
+            background: #fff;
+            color: var(--ink);
+            font: inherit;
+        }
+
+        input:focus,
+        select:focus {
+            border-color: var(--green);
+            outline: 3px solid rgb(49 91 76 / 18%);
+        }
+
+        button {
+            min-height: 44px;
+            margin-top: 18px;
+            padding: 10px 24px;
+            border: 0;
+            border-radius: 4px;
+            background: var(--wine);
+            color: white;
+            cursor: pointer;
+            font: inherit;
+            font-weight: 700;
+            transition: background-color 160ms ease, transform 160ms ease;
+        }
+
+        button:hover {
+            background: #713641;
+            transform: translateY(-1px);
+        }
+
+        button:focus-visible {
+            outline: 3px solid var(--green);
+            outline-offset: 3px;
+        }
+
+        footer {
+            color: var(--muted);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 22px 14px;
+            }
+
+            h1 {
+                margin-bottom: 20px;
+                padding: 28px 18px;
+            }
+
+            section {
+                margin-bottom: 14px;
+                padding: 22px 18px;
+            }
+
+            form {
+                grid-template-columns: 1fr;
+                gap: 5px;
+            }
+
+            th,
+            td {
+                padding: 9px 7px;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>ENTE LIVROS E VINHOS</h1>
+    <h1>ENTRE LIVROS E VINHOS</h1>
 
     <section>
         <h2>Sobre nós</h2>
